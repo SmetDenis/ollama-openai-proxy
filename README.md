@@ -1,1 +1,1 @@
-# OpenAI-to-Ollama
+# Ollama OpenAI Proxy

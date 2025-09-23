@@ -1,0 +1,22 @@
+{
+  "providers":
+    {
+      "openai": {
+        "type": "openai",
+        "baseURL": "https://api.openai.com/v1",
+        "apiKey": "OPENAI_API_KEY",
+        "models": [
+        {
+          "model" : "gemini/gemini-2.5-flash",
+          "llm_params" : {
+            "temperature" : 0
+          }
+        }
+        ],
+        "autoFetchModels": true,
+        "options": {
+            "stream": true
+        }
+      }
+    }
+}

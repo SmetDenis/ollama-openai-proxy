@@ -1,0 +1,27 @@
+{
+  "name": "openai-to-ollama-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/main.js",
+  "imports": {
+    "#root/*": "./*"
+  },
+  "dependencies": {
+    "@google/genai": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.102.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "nodemon src/main.js",
+    "debug": "NODE_ENV=development nodemon src/main.js",
+    "fix-lint": "npx prettier . --write --list-different"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
